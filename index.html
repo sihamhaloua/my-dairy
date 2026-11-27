@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e8">
+  <meta name="description" content="A tiny, cheerful random joke generator. Click for a fresh joke, whenever you need one.">
+  <title>Little Laughs — Random Joke Generator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar" aria-label="Site header">
+      <a class="brand" href="./" aria-label="Little Laughs home"><span class="brand-mark" aria-hidden="true">☺</span> little laughs</a>
+      <span class="top-note">a tiny pause for joy</span>
+    </header>
+
+    <section class="joke-card" aria-labelledby="page-title">
+      <div class="sparkle sparkle-one" aria-hidden="true">✳</div>
+      <div class="sparkle sparkle-two" aria-hidden="true">✦</div>
+      <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> YOUR DAILY DOSE OF SILLY</div>
+      <h1 id="page-title">Need a little<br><span>laugh?</span></h1>
+      <p class="intro">Take a breath, tap the button, and let the giggles find you.</p>
+
+      <article class="joke-panel" aria-live="polite" aria-atomic="true">
+        <div class="joke-meta"><span class="joke-icon" aria-hidden="true">☻</span><span id="joke-type">A little joke for you</span></div>
+        <p id="joke-text" class="joke-text">Your next smile is just one click away.</p>
+        <p id="joke-punchline" class="joke-punchline" hidden></p>
+      </article>
+
+      <p id="status" class="status" role="status">Ready when you are.</p>
+      <div class="actions">
+        <button id="new-joke" class="primary-button" type="button">
+          <span id="button-icon" aria-hidden="true">✦</span>
+          <span id="button-label">Make me laugh</span>
+        </button>
+        <button id="copy-joke" class="copy-button" type="button" disabled aria-label="Copy joke">Copy</button>
+      </div>
+      <p class="credit">Jokes brought to you by the <a href="https://official-joke-api.appspot.com/" target="_blank" rel="noopener noreferrer">Official Joke API</a>.</p>
+    </section>
+
+    <footer class="footer"><span>Made for brighter little moments</span><span aria-hidden="true">✿</span></footer>
+  </main>
+</body>
+</html>
